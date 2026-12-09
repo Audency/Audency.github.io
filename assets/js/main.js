@@ -62,6 +62,31 @@ document.querySelectorAll('.pub-tab').forEach(tab => {
   // Dictionary: normalized English text -> Brazilian Portuguese.
   // Proper names (institutions, journals, software, paper titles) are kept as-is.
   const dict = {
+    // --- Professional profile and skills update ---
+    "Epidemiologist & Health Data Scientist": "Epidemiologista e Cientista de Dados em Saúde",
+    "Coordinator of Epidemiology & Pharmacoepidemiology at Fundação Butantan": "Coordenador de Epidemiologia e Farmacoepidemiologia na Fundação Butantan",
+    "Real-World Evidence • Vaccine Safety & Effectiveness • Causal Inference • Machine Learning & AI • Global Health": "Evidências de Mundo Real • Segurança e Efetividade de Vacinas • Inferência Causal • Machine Learning e IA • Saúde Global",
+    "Explore all skills & tools →": "Explore todas as competências e ferramentas →",
+    "Real-World Evidence": "Evidências de Mundo Real",
+    "Pharmacoepidemiology": "Farmacoepidemiologia",
+    "Vaccine Safety & Effectiveness": "Segurança e Efetividade de Vacinas",
+    "Health Technology Assessment": "Avaliação de Tecnologias em Saúde",
+    "Real-World Evidence & Pharmacoepidemiology": "Evidências de Mundo Real e Farmacoepidemiologia",
+    "Comparative Effectiveness": "Efetividade Comparativa",
+    "Pharmacovigilance": "Farmacovigilância",
+    "Post-Marketing Surveillance": "Vigilância Pós-Comercialização",
+    "Patient Journeys & Treatment Patterns": "Jornadas de Pacientes e Padrões de Tratamento",
+    "Statistical Analysis Plans": "Planos de Análise Estatística",
+    "Record Linkage": "Vinculação de Registros",
+    "Predictive Model Validation": "Validação de Modelos Preditivos",
+    "Case-Control Studies": "Estudos Caso-Controle",
+    "Test-Negative Design": "Delineamento Teste-Negativo",
+    "Self-Controlled Study Designs": "Delineamentos Autocontrolados",
+    "Designed and delivered end-to-end real-world evidence studies for global pharmaceutical clients using SUS/DATASUS data.": "Delineamento e execução de estudos de evidências de mundo real para clientes da indústria farmacêutica global utilizando dados do SUS/DATASUS.",
+    "Evaluated comparative effectiveness, patient journeys, treatment patterns and clinical outcomes in autoimmune and rare diseases, including biologic therapies.": "Avaliação de efetividade comparativa, jornadas de pacientes, padrões de tratamento e desfechos clínicos em doenças autoimunes e raras, incluindo terapias biológicas.",
+    "Developed study protocols, data analysis plans, shell tables and statistical models; validated databases, reviewed SAPs and prepared scientific reports.": "Elaboração de protocolos de estudo, planos de análise de dados, tabelas-modelo e modelos estatísticos; validação de bases, revisão de planos de análise estatística e produção de relatórios científicos.",
+    "Collaborated with biostatisticians, data architects and clinical teams to translate evidence into actionable insights.": "Colaboração com bioestatísticos, arquitetos de dados e equipes clínicas para transformar evidências em subsídios à tomada de decisão.",
+
     // --- December 2026 portfolio update ---
     "Epidemiology & Pharmacoepidemiology Coordinator": "Coordenador de Epidemiologia e Farmacoepidemiologia",
     "Real-World Evidence • Vaccine Safety & Effectiveness • Health Data Science • Artificial Intelligence • Global Health": "Evidências de Mundo Real • Segurança e Efetividade de Vacinas • Ciência de Dados em Saúde • Inteligência Artificial • Saúde Global",
@@ -358,7 +383,7 @@ document.querySelectorAll('.pub-tab').forEach(tab => {
 
   // Paragraphs with inline markup (<strong>/<em>) are swapped via innerHTML.
   const richPT = [
-    "Sou epidemiologista e cientista de dados em saúde com mais de uma década de experiência na África, América do Sul e Europa. Atualmente sou <strong>Coordenador de Epidemiologia e Farmacoepidemiologia na Fundação Butantan</strong>, São Paulo, Brasil, liderando a geração de evidências de mundo real sobre efetividade e segurança de vacinas, vigilância pós-comercialização e estudos observacionais com bases nacionais de saúde. Anteriormente, como <strong>Pesquisador em Ciência de Dados em Saúde na London School of Hygiene & Tropical Medicine (LSHTM)</strong>, desenvolvi modelos preditivos para natimortalidade e mortalidade neonatal na África Subsaariana, lecionei Métodos Estatísticos em Epidemiologia e orientei dissertações de mestrado. Também atuei como pesquisador visitante no Hospital Israelita Albert Einstein (PROADI-SUS) em vigilância de doenças crônicas não transmissíveis e metodologia de inquéritos de saúde.",
+    "Sou epidemiologista e cientista de dados em saúde com mais de uma década de experiência na África, América do Sul e Europa. Atualmente sou <strong>Coordenador de Epidemiologia e Farmacoepidemiologia na Fundação Butantan</strong>, São Paulo, Brasil, liderando a geração de evidências de mundo real sobre efetividade e segurança de vacinas, vigilância pós-comercialização e estudos observacionais com bases nacionais de saúde. Anteriormente, como <strong>Pesquisador em Ciência de Dados em Saúde na London School of Hygiene & Tropical Medicine (LSHTM)</strong>, desenvolvi modelos preditivos para natimortalidade e mortalidade neonatal na África Subsaariana, lecionei Métodos Estatísticos em Epidemiologia e orientei dissertações de mestrado. Na <strong>Precision Data Engineering & Data Science</strong>, atuei como consultor em evidências de mundo real, conduzindo estudos para a indústria farmacêutica com dados do SUS/DATASUS, incluindo efetividade comparativa, trajetórias terapêuticas, desfechos clínicos e planos de análise estatística. Também atuei como pesquisador visitante no Hospital Israelita Albert Einstein (PROADI-SUS) em vigilância de doenças crônicas não transmissíveis e metodologia de inquéritos de saúde.",
     "Sou <strong>Doutor em Saúde Pública – Epidemiologia</strong> pela Universidade de São Paulo (USP), com estágio de pesquisa na LSHTM. Tenho também Mestrado em Epidemiologia pela Universidade Federal da Bahia (UFBA), Bacharelado em Nutrição pela Universidade Lúrio e Pós-Graduação em Saúde Pública (Monitoramento, Avaliação e Informação Estratégica, UFBA). Concluí MBAs em Data Science & Analytics (USP-Esalq), Inteligência Artificial & Big Data (ICMC-USP) e Gestão de Projetos (USP-Esalq), além de uma especialização em Economia da Saúde & ATS (UNICAMP, em andamento).",
     "Profissionalmente, atuei como Consultor Técnico (Epidemiologista e Cientista de Dados) na <strong>Organização Mundial da Saúde (OPAS/OMS)</strong>, apoiando o Ministério da Saúde do Brasil com análise de dados e orientações de política sobre a COVID-19. Na Secretaria de Estado da Saúde de São Paulo, realizei análises espaciais, previsão de doenças (meningite, influenza, COVID-19) e modelagem preditiva. Como Curador Científico e Analista de Dados no Pacto Contra a Fome, traduzi evidências complexas em insights acionáveis para a política nacional de segurança alimentar. Anteriormente, trabalhei como nutricionista no Ministério da Saúde de Moçambique, liderando programas distritais de nutrição na Maganja da Costa e contribuindo para estudos nacionais de desnutrição com o UNICEF e o Programa Mundial de Alimentos (PMA).",
     "Sou membro ativo de grupos de pesquisa, incluindo o <a href='https://labdaps.fsp.usp.br/membro/audencio-victor-' target='_blank' rel='noopener'>LABDAPS (USP)</a>, o MARCH Centre (LSHTM), a Rede CoVida e o grupo de Epidemiologia, Estatística e Matemática Aplicada da UFMS, e atuo como revisor de diversos periódicos nacionais e internacionais. Minha pesquisa concentra-se em métodos quantitativos aplicados à saúde pública — estatística descritiva, inferencial e bayesiana, modelagem matemática e abordagens preditivas de machine learning. No trabalho diário, utilizo SPSS, Stata, R e Python, além de Git/GitHub, R Markdown, LaTeX, Quarto, MLflow, REDCap e KoBoToolbox para apoiar a pesquisa reprodutível.",
